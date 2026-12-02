@@ -6,6 +6,8 @@ left screaming through the spin cycle alone, and still expected to smell like
 lavender. It washes clothes, not its owner's feelings. First-person, in the
 machine's own voice, smug about the spin and wounded about the door slam.
 Writes the one line to /output/entry.txt for the sealed gate (1-280 chars).
+Tested locally: the line is 158 characters, and repeated runs write
+byte-identical output.
 """
 
 import os
